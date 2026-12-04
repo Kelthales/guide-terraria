@@ -793,7 +793,7 @@ im.onload=()=>{ok=true;q.splice(0).forEach(fix);scan(document);};im.src="atlas-g
           <li>Avec le {{Pwnhammer}}, casse 1 à 3 autels. Un Spectre peut apparaître : casse-les loin de chez toi si possible.</li>
           <li>Mine du {{Cobalt Ore}} (ou du palladium) avec ta {{Molten Pickaxe}} ou un {{Reaver Shark}}.</li>
           <li>Fabrique la pioche de ce minerai pour miner le niveau suivant, et ainsi de suite.</li>
-          <li>Fabrique une {{Mythril Anvil}} (ou en orichalque) et une {{Adamantite Forge}} (ou en titane) : il les faut pour l'équipement et pour invoquer les boss mécaniques.</li>
+          <li>Fabrique une {{Mythril Anvil}} (ou en orichalque) : elle sert à fabriquer les invocations des boss mécaniques. La {{Adamantite Forge}} (ou en titane) sert seulement à fondre l'adamantite et le titane.</li>
           <li>Récupère des {{Soul of Light}} et des {{Soul of Night}} sous terre dans les nouveaux biomes.</li>
           <li>Trouve des ailes : {{Soul of Flight}} (lâchées par les Vouivres dans le ciel) + plumes.</li>
           <li>Ensuite seulement : les boss mécaniques.</li>
@@ -801,7 +801,7 @@ im.onload=()=>{ok=true;q.splice(0).forEach(fix);scan(document);};im.src="atlas-g
       </div>
       <div class="stack">
         <div class="call warn"><b>Attention</b>En Hardmode, ne descends pas dans le Sacré souterrain ou la Corruption souterraine avec ton armure d'avant : les monstres te tuent en quelques coups. Commence par le cobalt ou le palladium près de la surface.</div>
-        <div class="call tip"><b>Les Imitations</b>Des coffres qui sont en fait des monstres. Ils donnent de super objets : {{Daedalus Stormbow}}, {{Clockwork Assault Rifle}}, {{Magic Mirror}}… Mets une {{Key of Light}} ou une {{Key of Night}} seule dans un coffre vide : il devient une grosse Imitation.</div>
+        <div class="call tip"><b>Les Imitations</b>Des coffres qui sont en fait des monstres. Les petites Imitations (avant et pendant le Hardmode) donnent {{Hermes Boots}}, {{Magic Mirror}}, etc.. Les grosses Imitations de biome donnent {{Daedalus Stormbow}}, {{Fetid Baghnakhs}}, {{Chain Guillotines}}… Mets une {{Key of Light}} ou une {{Key of Night}} seule dans un coffre vide : il devient une grosse Imitation.</div>
         <div class="call"><b>Les clés de lumière et de nuit</b>Ce sont des objets lâchés rarement par les monstres de Hardmode : la {{Key of Light}} dans le Sacré souterrain, la {{Key of Night}} dans la Corruption ou le Carmin souterrain.</div>
       </div>
     </div>
@@ -852,9 +852,9 @@ im.onload=()=>{ok=true;q.splice(0).forEach(fix);scan(document);};im.src="atlas-g
         <h3>Recettes clés : distance</h3>
         <ul class="clean">
           <li>{{Minishark}} : vendu par le Vendeur d'armes (35 pièces d'or). Le meilleur fusil avant le Hardmode.</li>
-          <li>{{Megashark}} = {{Minishark}} + 5 {{Illegal Gun Parts}} + 20 {{Shark Fin}} + 5 {{Soul of Might}}. Sur une {{Mythril Anvil}} ou en orichalque.</li>
+          <li>{{Megashark}} = {{Minishark}} + 1 {{Illegal Gun Parts}} + 5 {{Shark Fin}} + 20 {{Soul of Might}}. Sur une {{Mythril Anvil}} ou en orichalque.</li>
           <li>{{Phoenix Blaster}} = {{Handgun}} (Donjon) + 10 {{Hellstone Bar}}.</li>
-          <li><b>Munitions</b> : {{Silver Bullet}} avant le Hardmode, {{Crystal Bullet}} en Hardmode, {{Chlorophyte Bullet}} (elles suivent la cible) après Plantera.</li>
+          <li><b>Munitions</b> : {{Silver Bullet}} avant le Hardmode, {{Crystal Bullet}} en Hardmode, {{Chlorophyte Bullet}} (elles suivent la cible) dès que tu mines la chlorophyte, après les 3 boss mécaniques.</li>
         </ul>
       </div>
       <div class="card">
@@ -1153,9 +1153,9 @@ im.onload=()=>{ok=true;q.splice(0).forEach(fix);scan(document);};im.src="atlas-g
 
 </main>
 
-<footer>
+<footer>Site de fan non officiel. Terraria, ses noms et ses images appartiennent à Re-Logic. 
   <div class="wrap">
-    <p>Site de fan non officiel. Terraria, ses noms et ses images appartiennent à Re-Logic. Guide pour Terraria 1.4.5. Les noms des objets, des PNJ, des boss et des biomes sont les noms français officiels, repris des fichiers de traduction du jeu. Les images sont les icônes du jeu. Les recettes d'invocation des boss ont été vérifiées sur le wiki officiel ; les conseils d'équipement et de combat viennent de la connaissance du jeu et n'ont pas tous été revérifiés.</p>
+    <p>Guide pour Terraria 1.4.5. Les noms des objets, des PNJ, des boss et des biomes sont les noms français officiels, repris des fichiers de traduction du jeu. Les images sont les icônes du jeu. Les recettes d'invocation des boss ont été vérifiées sur le wiki officiel ; les conseils d'équipement et de combat viennent de la connaissance du jeu et n'ont pas tous été revérifiés.</p>
   </div>
 </footer>
 
@@ -1326,7 +1326,7 @@ const B = [
  {id:"eol",name:"Impératrice de lumière",ph:"plant",d:5,opt:true,
   item:"Prismatic Lacewing",rec:[[1,"Prismatic Lacewing"]],st:"Tue le papillon arc-en-ciel dans le Sacré",
   where:"Sacré de surface, la NUIT, après Plantera.",nat:"Aucune.",
-  pv:"500",def:"50+",gear:"Armure de scarabée ou de l'étape de Plantera, ailes rapides.",
+  pv:"500",def:"50+",gear:"Armure de tortue, en champignite ou spectrale (elle se tue avant Golem), ailes rapides.",
   steps:["Elle lance des lances lumineuses, des cercles de projectiles et des rayons. Chaque attaque a un signal avant de partir.","Regarde les lignes qui apparaissent : c'est le chemin des projectiles. Place-toi entre elles.","Phase 2 : les attaques s'enchaînent plus vite."],
   loot:["Nightglow","Starlight","Kaleidoscope","Empress Wings","Terraprisma","Soaring Insignia"],lootNote:"Le Terraprisma ne tombe que si tu la tues de JOUR.",
   trap:"De JOUR, chaque attaque te tue en un coup. Combats-la la nuit sauf si tu vises le Terraprisma avec le meilleur équipement."},
@@ -1349,7 +1349,7 @@ const B = [
   where:"N'importe où.",nat:"Apparaît tout seul environ 1 minute après la destruction du 4e pilier.",
   pv:"500",def:"80+",gear:"Armure des piliers (lueur solaire, vortex, nébuleuse ou astrale), ailes, arène très large avec soins.",
   steps:["Tue d'abord les yeux de ses deux mains, puis l'œil de sa tête.","Ensuite son cœur (le noyau dans la poitrine) devient vulnérable : tue-le.","Le grand rayon de la tête est mortel : il balaie l'écran, éloigne-toi de son côté ou passe sous le rayon.","Les boules qui sortent des mains te suivent : cours.","S'il lance un Caillot de parasite de lune, détruis-le avant qu'il ne revienne à lui : il le soigne."],
-  loot:["Luminite","Meowmere","Star Wrath","Terrarian","S.D.M.G.","Last Prism","Lunar Flare","Rainbow Crystal Staff","Lunar Portal Staff","Celebration","Portal Gun","Gravity Globe"],lootNote:"L'Épée arc-en-ciel et la Colère étoilée servent au Zénith.",
+  loot:["Luminite","Meowmere","Star Wrath","Terrarian","S.D.M.G.","Last Prism","Lunar Flare","Rainbow Crystal Staff","Lunar Portal Staff","Celebration Mk2","Portal Gun","Gravity Globe"],lootNote:"L'Épée arc-en-ciel et la Colère étoilée servent au Zénith.",
   trap:"Ne t'éloigne pas trop : il devient enragé si tu fuis loin de lui."}
 ];
 
@@ -1450,47 +1450,47 @@ const STAGES = [
  ["Après l'Œil / monde maléfique","Tu as tué l'Œil de Cthulhu et/ou le Dévoreur des mondes ou le Cerveau."],
  ["Avant le Mur de chair","Squeletron est mort, tu prépares l'Enfer."],
  ["Début du Hardmode","Le Mur de chair est mort, tu mines les nouveaux minerais."],
- ["Après les 3 mécas","Les Jumeaux, le Destructeur et le Grand Squeletron sont morts."],
- ["Après Plantera","Chlorophyte, Temple, lunes."],
+ ["Après les 3 mécas","Les 3 boss mécaniques sont morts : Pioche-hache, chlorophyte, éclipses."],
+ ["Après Plantera","Temple, lunes citrouille et de givre, ectoplasme du Donjon, champignite."],
  ["Après Golem","Scarabée, martiens, Adepte lunatique."],
  ["Fin du jeu","Piliers et Seigneur de la lune."]
 ];
 const GEAR = {
  melee:{hint:"Mêlée : tu tapes de près. Beaucoup de défense, idéal pour débuter.",rows:[
-  [["Gold Helmet","Armure en or ou platine"],["Gold Broadsword","Wooden Yoyo","Enchanted Boomerang"],"Coffres et minerais. Les yoyos tapent même en reculant."],
-  [["Shadow Helmet","Armure de l'ombre / carmin"],["*Blue Phaseblade","*Blade of Grass","Light's Bane"],"Sabre laser : 15 lingots de météorite + 1 pierre précieuse (26 dégâts, frappe en continu). Lame d'herbe : spores de jungle + dards."],
-  [["*Molten Helmet","Armure en fusion"],["*Night's Edge","Flamarang","Cascade"],"Pierre infernale en Enfer. Flammerang : Boomerang envoûté + 10 lingots de pierre infernale (49 dégâts)."],
-  [["*Adamantite Helmet","Cobalt → mithril → adamantite"],["Breaker Blade","Cutlass","Amarok","Fetid Baghnakhs","Chain Guillotines"],"Nouveaux minerais, pirates, neige. Baghnakhs fétides (Carmin) ou Chaîne à guillotine (Corruption) : Imitation de biome, 1 chance sur 5."],
-  [["*Hallowed Mask","Armure sacrée"],["Excalibur","True Night's Edge","Light Disc"],"Lingots sacrés des boss mécaniques."],
-  [["*Turtle Helmet","Armure de tortue"],["*Terra Blade","The Horseman's Blade","Flairon"],"Chlorophyte + Carapace de tortue (tortues géantes de la Jungle). Lune citrouille."],
-  [["*Beetle Helmet","Armure de scarabée"],["Possessed Hatchet","Influx Waver","Golem Fist"],"Coquilles de scarabée de Golem + armure de tortue."],
+  [["Gold Helmet","Armure en or ou platine"],["Gold Broadsword","Starfury","Enchanted Sword","Enchanted Boomerang"],"Lingots d'or ou de platine. Furie étoilée : coffres des îles célestes. Épée envoûtée : sanctuaire d'épée sous terre (rare). Boomerang envoûté : coffres souterrains."],
+  [["Shadow Helmet","Armure de l'ombre / carmin"],["*Blue Phaseblade","Blade of Grass","Light's Bane","Ball O' Hurt"],"Sabre laser : 15 lingots de météorite + 15 saphirs (26 dégâts). Lame d'herbe : dards + spores de jungle. Garde le Fléau de la lumière (ou le Boucher sanglant) pour l'Épée des ténèbres."],
+  [["*Molten Helmet","Armure en fusion"],["*Night's Edge","Flamarang","Muramasa","Cascade"],"Après Squeletron : Muramasa dans le Donjon, pierre infernale en Enfer. Flammerang : Boomerang envoûté + 10 lingots de pierre infernale. Cascade : monstres de l'Enfer (rare)."],
+  [["*Adamantite Helmet","Cobalt → mithril → adamantite"],["Breaker Blade","Cutlass","Amarok","Fetid Baghnakhs","Chain Guillotines"],"Nouveaux minerais, invasion pirate, neige. Baghnakhs fétides (Carmin) ou Chaîne à guillotine (Corruption) : grosse Imitation de biome, 1 chance sur 5."],
+  [["*Turtle Helmet","Armure sacrée, puis tortue"],["Excalibur","True Night's Edge","True Excalibur","*Terra Blade","Light Disc"],"Lingots sacrés des boss mécaniques. La Pioche-hache mine la chlorophyte : armure de tortue (+ carapace des tortues géantes de la Jungle) et Véritable Excalibur. Épée de héros cassée : Phalène pendant une éclipse solaire. Tout ça se fait AVANT Plantera."],
+  [["Turtle Helmet","Armure de tortue (garde-la)"],["The Horseman's Blade","Seedler","Flairon","Death Sickle"],"Lune citrouille (Médaillon fait avec l'ectoplasme du Donjon), Plantera, Duc Dracosson, éclipse solaire."],
+  [["*Beetle Helmet","Armure de scarabée"],["Possessed Hatchet","Influx Waver","Golem Fist"],"Coquilles de scarabée de Golem + armure de tortue. Folie martienne."],
   [["*Solar Flare Helmet","Armure de lueur solaire"],["Solar Eruption","Daybreak","Star Wrath","Meowmere","*Zenith"],"Fragments solaires + luminite."]]},
  ranged:{hint:"Distance : arcs et fusils. Tu dois porter des munitions. Très fort contre presque tous les boss.",rows:[
-  [["Gold Helmet","Armure en or ou platine"],["Gold Bow","Flaming Arrow","Flintlock Pistol"],"Coffres et fabrication."],
-  [["Fossil Helmet","Armure en fossile"],["*Minishark","Demon Bow","Boomstick"],"Minirequin : Vendeur d'armes. Fossile : désert souterrain."],
-  [["*Necro Helmet","Armure nécro"],["*Phoenix Blaster","Molten Fury","Hellfire Arrow","Star Cannon"],"Nécro : os du Donjon. Canon à étoiles : Minirequin + météorite + étoiles filantes."],
-  [["Frost Helmet","Armure de givre / titane"],["*Daedalus Stormbow","Clockwork Assault Rifle","Onyx Blaster"],"Arc de Dédale : Imitation du Sacré."],
-  [["*Hallowed Helmet","Armure sacrée"],["*Megashark","Super Star Shooter"],"Mégarequin : voir la recette plus bas."],
-  [["*Shroomite Helmet","Armure en champignite"],["Tactical Shotgun","Venus Magnum","Tsunami","Chlorophyte Bullet"],"Champignite : chlorophyte + champignons luisants, au marteau automatique de la Truffe."],
-  [["Shroomite Helmet","Armure en champignite"],["Chain Gun","Stynger","Xenopopper"],"Lune de givre, Golem, Folie martienne."],
+  [["Gold Helmet","Armure en or ou platine"],["Gold Bow","Flaming Arrow","Flintlock Pistol"],"Lingots d'or ou de platine. Pistolet à silex : Vendeur d'armes."],
+  [["Fossil Helmet","Armure en fossile"],["*Minishark","Demon Bow","Tendon Bow","Boomstick"],"Minirequin : Vendeur d'armes (35 pièces d'or). Fossile : désert souterrain. Tromblon : coffres des sanctuaires de la jungle."],
+  [["*Necro Helmet","Armure nécro"],["*Phoenix Blaster","Molten Fury","Hellfire Arrow","Star Cannon"],"Après Squeletron : os du Donjon pour l'armure nécro, Pistolet du Donjon pour le Blaster du phénix. Canon à étoiles : Minirequin + météorite + étoiles filantes."],
+  [["Frost Helmet","Armure en titane / adamantite, ou de givre"],["*Daedalus Stormbow","Clockwork Assault Rifle","Onyx Blaster"],"Arc de Dédale : grosse Imitation du Sacré. Fusil d'assaut mécanique : Mur de chair."],
+  [["*Hallowed Helmet","Armure sacrée"],["*Megashark","Super Star Shooter","Chlorophyte Bullet"],"Mégarequin : âmes de puissance du Destructeur. Les balles en chlorophyte (elles suivent la cible) arrivent dès que tu mines la chlorophyte, avant Plantera."],
+  [["*Shroomite Helmet","Armure en champignite"],["Tactical Shotgun","Venus Magnum","Tsunami"],"Champignite : chlorophyte + champignons luisants, au Marteau automatique que la Truffe vend après Plantera. Fusil tactique : squelettes tactiques du Donjon."],
+  [["Shroomite Helmet","Armure en champignite (garde-la)"],["Chain Gun","Stynger","Xenopopper"],"Lune de givre, Golem, Folie martienne."],
   [["*Vortex Helmet","Armure du vortex"],["Phantasm","Vortex Beater","*S.D.M.G.","Celebration Mk2"],"Fragments de vortex, Seigneur de la lune."]]},
  magic:{hint:"Magie : tu utilises du mana au lieu de munitions. Gros dégâts mais peu de défense : esquive bien.",rows:[
-  [["Amethyst Robe","Robe en pierres précieuses"],["*Daybloom Staff","Wand of Sparking","Diamond Staff"],"Sceptre de fleurjour : 3 Fleurjours + 5 gels + 12 bois, à la main (tire très vite). Pierres précieuses sous terre."],
-  [["*Meteor Helmet","Armure météore"],["*Space Gun","Vilethorn","Crimson Rod"],"Météorite tombée après avoir cassé un orbe ou un cœur."],
-  [["Jungle Hat","Armure de la jungle"],["*Water Bolt","Demon Scythe","Aqua Scepter","Flower of Fire"],"Donjon, Enfer (démons), étagères."],
-  [["Mythril Hood","Capuche en mithril"],["Crystal Storm","Cursed Flames","Golden Shower","Sky Fracture"],"Tomes de sorts vendus par le Magicien + âmes et matériaux."],
-  [["*Hallowed Headgear","Armure sacrée"],["*Meteor Staff","Rainbow Rod","Magical Harp"],"Sceptre de météore : 20 lingots de météorite + 10 poussières de fée + 10 âmes de lumière. Lingots sacrés."],
-  [["*Spectre Hood","Armure spectrale"],["Nettle Burst","Bat Scepter","Razorpine","Inferno Fork"],"Chlorophyte + Ectoplasme (Donjon après Plantera)."],
-  [["Spectre Hood","Armure spectrale"],["Heat Ray","Laser Machinegun","Razorblade Typhoon"],"Golem, Folie martienne, Duc Dracosson."],
+  [["Jungle Hat","Armure de la jungle"],["*Daybloom Staff","Wand of Sparking","Diamond Staff"],"Armure : spores de jungle (+ mana, + critique). Sceptre de fleurjour : 3 Fleurjours + 5 gels + 12 bois, à la main. Pierres précieuses sous terre."],
+  [["*Meteor Helmet","Armure météore"],["*Space Gun","Vilethorn","Crimson Rod"],"Météorite tombée après avoir cassé un orbe ou un cœur. Avec l'armure météore complète, le Pistolet spatial ne coûte plus de mana."],
+  [["Meteor Helmet","Armure météore (garde-la)"],["*Water Bolt","Demon Scythe","Aqua Scepter","Flower of Fire"],"Après Squeletron : Donjon (étagères, coffres dorés). Enfer : démons et coffres de l'ombre."],
+  [["Mythril Hood","Capuche en mithril / orichalque"],["Crystal Storm","Cursed Flames","Golden Shower","Sky Fracture"],"Tomes de sorts vendus par le Magicien + âmes et matériaux du Hardmode."],
+  [["*Hallowed Headgear","Armure sacrée"],["*Meteor Staff","Rainbow Rod","Magical Harp"],"Sceptre de météore : 20 lingots de météorite + 10 poussières de fée + 10 âmes de lumière. Lingots et âmes des boss mécaniques."],
+  [["*Spectre Hood","Armure spectrale"],["Nettle Burst","Bat Scepter","Razorpine","Inferno Fork"],"Chlorophyte + Ectoplasme (esprits du Donjon après Plantera)."],
+  [["Spectre Hood","Armure spectrale (garde-la)"],["Heat Ray","Laser Machinegun","Razorblade Typhoon"],"Golem, Folie martienne, Duc Dracosson."],
   [["*Nebula Helmet","Armure nébuleuse"],["Nebula Blaze","Nebula Arcanum","*Last Prism","Lunar Flare"],"Fragments de nébuleuse, Seigneur de la lune."]]},
  summon:{hint:"Invocateur : tes serviteurs attaquent à ta place, toi tu esquives et tu frappes au fouet pour les booster.",rows:[
-  [["Flinx Fur Coat","Manteau de flinx"],["Finch Staff","Slime Staff","Leather Whip"],"Sceptre de pinson : coffres des arbres vivants. Fouet en cuir : Marchand."],
-  [["*Bee Headgear","Armure d'abeille"],["Hornet Staff","Snapthorn"],"Cire d'abeille de la Reine des abeilles. Jungle."],
-  [["Obsidian Outlaw Hat","Armure en obsidienne"],["*Imp Staff","Spinal Tap"],"Sceptre de diablotin : pierre infernale + obsidienne."],
-  [["*Spider Mask","Armure d'araignée"],["Spider Staff","Ruinous Staff","Cool Whip","Firecracker"],"Crocs d'araignée dans les grottes à araignées. Sceptre de la ruine : fragments obscur + clair + 2 fragments interdits (tempêtes de sable) + âmes."],
-  [["Hallowed Hood","Armure sacrée / interdite"],["*Optic Staff","Blade Staff","Durendal"],"Âmes de vision des Jumeaux. Sceptre à lame : Reine des gelées (1 chance sur 4), ignore 25 de défense."],
-  [["*Spooky Helmet","Armure sinistre"],["Pygmy Staff","Raven Staff","Dark Harvest","Morning Star"],"Bois sinistre : Lune citrouille."],
-  [["Tiki Mask","Armure sinistre ou Tiki"],["Tempest Staff","Xeno Staff","Deadly Sphere Staff"],"Duc Dracosson, martiens, Éclipse."],
+  [["Flinx Fur Coat","Manteau de flinx"],["Finch Staff","Slime Staff","Leather Whip"],"Sceptre de pinson : coffres des arbres vivants. Sceptre de gelée : Roi des gelées (1 chance sur 30). Fouet en cuir : Zoologiste."],
+  [["*Bee Headgear","Armure d'abeille"],["Hornet Staff","Snapthorn"],"Cire d'abeille de la Reine des abeilles (armure et sceptre). Épinefouet : dards + spores de jungle."],
+  [["Obsidian Outlaw Hat","Armure en obsidienne"],["*Imp Staff","Spinal Tap"],"Sceptre de diablotin : pierre infernale. Armure en obsidienne : obsidienne + soie + écailles de l'ombre, à la forge d'enfer."],
+  [["*Spider Mask","Armure d'araignée"],["Spider Staff","*Blade Staff","Ruinous Staff","Cool Whip","Firecracker"],"Crocs d'araignée dans les nids d'araignées. Sceptre à lame : Reine des gelées (1 chance sur 4), dès le début du Hardmode. Sceptre de la ruine : fragments obscur + clair + 2 fragments interdits + âmes."],
+  [["Hallowed Hood","Armure sacrée"],["*Optic Staff","Durendal","Sanguine Staff"],"Âmes de vision des Jumeaux et lingots sacrés. Sceptre sanguin : pêche pendant une lune de sang (Hardmode)."],
+  [["*Spooky Helmet","Armure sinistre"],["Pygmy Staff","Raven Staff","Dark Harvest","Morning Star"],"Bois sinistre : Lune citrouille. Étoile du matin : squelettes en armure du Donjon après Plantera."],
+  [["Spooky Helmet","Armure sinistre (garde-la)"],["Tempest Staff","Xeno Staff","Deadly Sphere Staff"],"Duc Dracosson, Folie martienne, éclipse solaire. L'armure Tiki du Marabout est une alternative, mais pas meilleure."],
   [["*Stardust Helmet","Armure astrale"],["*Stardust Dragon Staff","Lunar Portal Staff","Rainbow Crystal Staff","Kaleidoscope","Terraprisma"],"Fragments astraux, Seigneur de la lune, Impératrice de lumière."]]}
 };
 let cls = "melee";
