@@ -245,6 +245,14 @@ td .cell{display:flex;flex-wrap:wrap;gap:6px 10px}
 .must{outline:2px solid var(--gold);outline-offset:1px}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
 
+/* reforge */
+.rf h3{display:flex;gap:8px;align-items:center;font-size:1.08rem}
+.rf h3 img{width:28px;height:28px;object-fit:contain;flex:none}
+.rf .best{font-family:var(--f-display);font-size:1.5rem;color:var(--gold);text-shadow:var(--outline1);line-height:1.1}
+.rf .best span{font-family:var(--f-body);font-size:.85rem;color:var(--muted);text-shadow:none;font-weight:400}
+table.rft{min-width:0}
+table.rft td:first-child{white-space:nowrap}
+@media (max-width:600px){table.rft{font-size:.88rem}table.rft th,table.rft td{padding:8px 6px}table.rft td:first-child{white-space:normal}}
 /* PNJ */
 .npcs{display:grid;gap:8px}
 .npc{display:grid;grid-template-columns:40px minmax(0,1fr);gap:10px;align-items:start;font-size:.94rem}
@@ -336,6 +344,7 @@ im.onload=()=>{ok=true;q.splice(0).forEach(fix);scan(document);};im.src="atlas-g
     <a href="#stuff"><img data-s="img/i-terra-blade.png" alt="">Équipement</a>
     <a href="#pioches"><img data-s="img/i-molten-pickaxe.png" alt="">Minerais et pioches</a>
     <a href="#accessoires"><img data-s="img/i-terraspark-boots.png" alt="">Accessoires</a>
+    <a href="#reforge"><img data-s="img/n-goblin-tinkerer.png" alt="">Meilleurs préfixes</a>
     <a href="#events"><img data-s="img/i-pumpkin-moon-medallion.png" alt="">Événements</a>
     <a href="#pnj"><img data-s="img/n-guide.png" alt="">PNJ</a>
     <a href="#astuces"><img data-s="img/i-life-crystal.png" alt="">Astuces</a>
@@ -932,7 +941,76 @@ im.onload=()=>{ok=true;q.splice(0).forEach(fix);scan(document);};im.src="atlas-g
         <li>{{Fire Gauntlet}} = {{Mechanical Glove}} + {{Magma Stone}} (mêlée).</li>
       </ul></div>
     </div>
-    <div class="call" style="margin-top:16px"><b>Les préfixes : reforger chez le Gobelin bricoleur</b>Chaque accessoire peut avoir un préfixe. Les meilleurs : <b>Protecteur</b> (+4 défense) pour survivre, <b>Menaçant</b> (+4 % dégâts) pour taper, <b>Chanceux</b> (+4 % critique), <b>Rapide</b> (vitesse). Pour les armes : <b>Légendaire</b> (mêlée), <b>Irréel</b> (distance), <b>Mythique</b> (magie), <b>Impitoyable</b> (invocation). Reforger coûte de l'argent : fais-le quand tu en as en trop.</div>
+    <div class="call" style="margin-top:16px"><b>Les préfixes : reforger chez le Gobelin bricoleur</b>Chaque accessoire et chaque arme peut avoir un préfixe : <b>Défenseur</b> (+4 défense) ou <b>Menaçant</b> (+4 % de dégâts) pour les accessoires. Le détail pour chaque type d'arme est dans la section <a href="#reforge">Meilleurs préfixes</a> juste en dessous.</div>
+  </div>
+</section>
+
+<!-- REFORGE -->
+<section id="reforge">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Divin, Démoniaque, Légendaire…</span>
+      <h2>Les meilleurs préfixes (reforge)</h2>
+      <p class="prose">Le <b>Gobelin bricoleur</b> <img data-s="img/n-goblin-tinkerer.png" alt="" style="width:22px;height:22px;vertical-align:-5px"> reforge tes armes et accessoires contre de l'argent : chaque essai tire un préfixe au hasard dans la liste de ce type d'objet. Les chiffres ci-dessous sont lus dans le code de Terraria 1.4.5. Le meilleur préfixe n'est pas le même selon le type d'arme : un arc ne peut jamais être « Légendaire », une lance jamais « Légendaire » non plus.</p>
+    </div>
+
+    <h3 style="margin-bottom:12px">Armes : le meilleur préfixe par type</h3>
+    <div class="grid3 rf">
+      <div class="card">
+        <h3><img data-s="img/i-terra-blade.png" alt="">Épées, marteaux, haches, pioches, fouets</h3>
+        <p class="best">Légendaire <span>(Legendary)</span></p>
+        <p>+15 % dégâts · +5 % critique · +10 % vitesse · +10 % taille · +15 % recul</p>
+        <p class="small muted">Sinon : <b>Divin</b> (+15 % dégâts, +5 % critique, +15 % recul) ou <b>Démoniaque</b> (pareil sans le recul). Les fouets tirent dans cette liste aussi : un fouet Légendaire frappe 10 % plus vite.</p>
+      </div>
+      <div class="card">
+        <h3><img data-s="img/i-megashark.png" alt="">Arcs et armes à feu</h3>
+        <p class="best">Iréel <span>(Unreal)</span></p>
+        <p>+15 % dégâts · +5 % critique · +10 % vitesse · +10 % vitesse des projectiles · +15 % recul</p>
+        <p class="small muted">Sinon : <b>Divin</b> ou <b>Démoniaque</b>. Pour une arme très rapide comme le Mégarequin, la vitesse de tir de l'Iréel compte beaucoup.</p>
+      </div>
+      <div class="card">
+        <h3><img data-s="img/i-last-prism.png" alt="">Armes magiques</h3>
+        <p class="best">Mythique <span>(Mythical)</span></p>
+        <p>+15 % dégâts · +5 % critique · +10 % vitesse · −10 % de mana · +15 % recul</p>
+        <p class="small muted">Si tu manques de mana : <b>Autoritaire</b> (+15 % dégâts, −15 % de mana, +5 % recul). Sinon : <b>Divin</b> ou <b>Démoniaque</b>.</p>
+      </div>
+      <div class="card">
+        <h3><img data-s="img/i-stardust-dragon-staff.png" alt="">Sceptres d'invocation (sbires et tourelles)</h3>
+        <p class="best">Légendaire <span>(Fabled, nouveau en 1.4.5)</span></p>
+        <p>+15 % dégâts · +15 % recul · +10 de pénétration d'armure · +3 de bonus de marquage</p>
+        <p class="small muted">Sinon : <b>Méritant</b> (+15 % dégâts, +8 de pénétration). <b>Impitoyable</b> (+18 % dégâts, −10 % recul) frappe un peu plus fort sur le papier, mais sans pénétration : contre un boss qui a de la défense, le Légendaire gagne, car les sbires frappent souvent et peu fort.</p>
+      </div>
+      <div class="card">
+        <h3><img data-s="img/i-terrarian.png" alt="">Lances, boomerangs, yoyos, foreuses, tronçonneuses</h3>
+        <p class="best">Divin <span>(Godly)</span></p>
+        <p>+15 % dégâts · +5 % critique · +15 % recul</p>
+        <p class="small muted"><b>Démoniaque</b> donne les mêmes dégâts et le même critique, sans le recul : presque aussi bon. Exception : le yoyo <b>Terrarien</b> peut avoir un Légendaire spécial (+17 % dégâts, +8 % critique, +17 % recul).</p>
+      </div>
+      <div class="card">
+        <h3><img data-s="img/i-zenith.png" alt="">Divin ou Démoniaque ?</h3>
+        <p>Les deux donnent <b>+15 % dégâts et +5 % critique</b>. Divin ajoute seulement +15 % de recul. Si tu as l'un des deux, tu peux arrêter de reforger cette arme : la différence est minime.</p>
+        <p class="small muted">Une arme sans recul ne peut pas recevoir un préfixe qui touche le recul, et une arme à dégâts très faibles ne peut pas recevoir un préfixe dont l'effet serait arrondi à zéro.</p>
+      </div>
+    </div>
+
+    <h3 style="margin:28px 0 12px">Accessoires : un préfixe par accessoire</h3>
+    <div class="tablewrap">
+      <table class="rft">
+        <thead><tr><th>Préfixe</th><th>Effet exact</th><th>Quand le prendre</th></tr></thead>
+        <tbody>
+          <tr><td><b>Défenseur</b> (Warding)</td><td>+4 défense</td><td>Le choix sûr, surtout en Expert ou Maître et contre un boss difficile. Avec 5 accessoires, ça fait +20 de défense.</td></tr>
+          <tr><td><b>Menaçant</b> (Menacing)</td><td>+4 % dégâts, toutes classes (invocation comprise)</td><td>Quand tu survis bien et que tu veux tuer plus vite. Le seul bon préfixe offensif pour l'invocateur.</td></tr>
+          <tr><td><b>Chance</b> (Lucky)</td><td>+4 % critique (mêlée, distance, magie)</td><td>Presque équivalent à Menaçant pour ces 3 classes. <b>Inutile pour l'invocateur</b> : les sbires ne font pas de coups critiques.</td></tr>
+          <tr><td><b>Bref</b> (Quick)</td><td>+4 % vitesse de déplacement</td><td>Pour esquiver plus facilement, si tu trouves ton personnage lent.</td></tr>
+          <tr><td><b>Violent</b> (Violent)</td><td>+4 % vitesse de mêlée</td><td>Pour une arme de mêlée qui frappe lentement.</td></tr>
+          <tr><td><b>Obscur</b> (Arcane)</td><td>+20 de mana max</td><td>Seulement si un mage manque de mana.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="grid2" style="margin-top:16px">
+      <div class="call tip"><b>Le mélange conseillé</b>Commence avec <b>Défenseur</b> sur tous tes accessoires. Quand tu ne meurs plus contre les boss de ton étape, remplace-les un par un par <b>Menaçant</b> (ou <b>Chance</b> si tu n'es pas invocateur). Garde 1 ou 2 Défenseur en Maître.</div>
+      <div class="call"><b>Bon à savoir</b>Les niveaux en dessous existent : Blindé (+3), Protecteur (+2), Difficile (+1) pour la défense ; Furieux (+3 %), Perçant (+2 %), Denté (+1 %) pour les dégâts. Le meilleur préfixe fait aussi monter la rareté de l'objet (la couleur de son nom) et sa valeur de revente.</div>
+    </div>
   </div>
 </section>
 </div>
